@@ -1,0 +1,14 @@
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Dependencies (tracked separately if needed)
+# lib/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Gas snapshot is intentionally tracked
